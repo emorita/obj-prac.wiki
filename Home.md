@@ -1,4 +1,15 @@
- public partial class Form1 : Form
+
+
+
+
+
+
+
+
+
+
+ 
+public partial class Form1 : Form
     {
         static Random rand = new Random();
         /** データの種類*/
